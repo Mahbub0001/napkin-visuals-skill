@@ -1,0 +1,51 @@
+{
+  "name": "napkin-visuals-skill",
+  "version": "1.0.0",
+  "description": "Universal AI Agent Skill for generating diagrams, flowcharts, workflows, charts, mind maps, and presentation visuals with the Napkin AI API. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "napkin-visuals": "skills/napkin-visuals/scripts/napkin.mjs"
+  },
+  "files": [
+    "skills/napkin-visuals/",
+    "install.sh",
+    "install.ps1",
+    "INSTALL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "lint": "node --check skills/napkin-visuals/scripts/napkin.mjs && node --check tests/cli.test.mjs && node --check tests/http-integration.test.mjs && node --check tests/skill-structure.test.mjs",
+    "validate:skill": "node --test tests/skill-structure.test.mjs"
+  },
+  "keywords": [
+    "napkin-ai",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "antigravity",
+    "codex",
+    "opencode",
+    "gemini-cli",
+    "github-copilot",
+    "diagram-generator",
+    "flowchart",
+    "workflow-diagram",
+    "visual-charts",
+    "skills-sh"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mahbub0001/napkin-visuals-skill.git"
+  },
+  "homepage": "https://github.com/Mahbub0001/napkin-visuals-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Mahbub0001/napkin-visuals-skill/issues"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+*.local
+config.json
+.napkin-cache/
+tmp/
+dist/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+napkin-output/
+skills-lock.json
