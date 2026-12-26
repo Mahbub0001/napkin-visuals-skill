@@ -19,7 +19,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node --test tests/*.test.mjs",
+    "test": "node --test tests/cli.test.mjs tests/http-integration.test.mjs tests/skill-structure.test.mjs",
     "lint": "node --check skills/napkin-visuals/scripts/napkin.mjs && node --check tests/cli.test.mjs && node --check tests/http-integration.test.mjs && node --check tests/skill-structure.test.mjs",
     "validate:skill": "node --test tests/skill-structure.test.mjs"
   },
